@@ -1,0 +1,29 @@
+{
+  "eyebrow": "Orchard · move to live ordering · live status",
+  "title": "Where the move stands",
+  "coordinator": "Claude",
+  "unit": "tasks",
+  "baseline": "Before the move",
+  "target": "Release 3",
+  "milestone": "Usable checkpoint",
+  "audiences": [
+    {
+      "key": "member",
+      "label": "For members"
+    },
+    {
+      "key": "team",
+      "label": "For the packing team"
+    },
+    {
+      "key": "behind",
+      "label": "Behind the scenes"
+    }
+  ],
+  "copy": {
+    "fromtoTitle": "From → To: what changes for members and the packing team",
+    "fromtoIntro": "Each area runs from the service before the move (a weekly emailed order form) to Release 3, the agreed stopping point. The marker shows how far the work has moved today. Green, amber and red judge the design and its delivery risk, with the reason beside each.",
+    "haveIntro": "Built and independently checked; waiting in PR #41 unless marked otherwise."
+  },
+  "footer": "Kept current by Claude, the build coordinator, at every merge, wave change and check-in. Example data for the invented Orchard project; no private content appears on this page."
+}

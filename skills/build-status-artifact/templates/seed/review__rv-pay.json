@@ -1,0 +1,11 @@
+{
+  "order": 5,
+  "area": "Payments move",
+  "rag": "green",
+  "verdict": "A two-week overlap with matching totals is a safe, common way to move processors.",
+  "recommendation": "Keep the overlap; do not shorten it to save a fee.",
+  "evidence": [
+    "Stage 4 plan"
+  ],
+  "against": "Never double-charge a member"
+}

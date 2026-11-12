@@ -1,0 +1,12 @@
+{
+  "order": 4,
+  "name": "Packing and delivery",
+  "short": "S3",
+  "status": "building",
+  "summary": "A live packing screen for the team and a delivery tracker for members.",
+  "leavesDone": 4,
+  "leavesTotal": 12,
+  "leavesNote": "4 of 12 tasks merged",
+  "statusLabel": "Wave 2 building",
+  "flag": "Gate 3 after this"
+}

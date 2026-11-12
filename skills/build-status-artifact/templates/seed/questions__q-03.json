@@ -1,0 +1,19 @@
+{
+  "order": 3,
+  "question": "Should the packing screen keep working offline for a whole shift?",
+  "context": "Raised by the review: the barn's wifi is untested. Full offline support adds about four tasks to Stage 3.",
+  "choices": [
+    {
+      "key": "A",
+      "label": "Yes, offline for the whole shift"
+    },
+    {
+      "key": "B",
+      "label": "Ride out short drops only; keep the printed list as a backup"
+    }
+  ],
+  "defaultKey": "B",
+  "neededBy": "before Gate 3",
+  "status": "proposed",
+  "source": "review"
+}

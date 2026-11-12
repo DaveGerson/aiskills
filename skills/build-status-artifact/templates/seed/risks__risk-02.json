@@ -1,0 +1,9 @@
+{
+  "order": 2,
+  "risk": "The barn's wifi may drop during packing, leaving the screen stale.",
+  "likelihood": "medium",
+  "impact": "medium",
+  "mitigation": "Keep the printed list as a backup for the first two Thursdays; test the tablets in the barn first.",
+  "owner": "Packing team lead",
+  "status": "open"
+}

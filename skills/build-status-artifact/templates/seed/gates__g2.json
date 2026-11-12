@@ -1,0 +1,14 @@
+{
+  "order": 2,
+  "name": "Gate 2",
+  "afterStage": "s2",
+  "opens": "Packing and delivery for everyone",
+  "status": "yours",
+  "needs": [
+    "Swaps tried by the packing team on a real Thursday",
+    "No order lost across 200 test orders (recorded)",
+    "Merge PR #41"
+  ],
+  "ownerPart": "One Thursday trial with the packing team, about 2 hours",
+  "note": "The build side is done; your trial and merge are open."
+}

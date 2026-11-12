@@ -1,0 +1,18 @@
+{
+  "order": 2,
+  "area": "Change this week's box",
+  "who": "Member",
+  "from": "Reply to the email by Wednesday; staff edited a spreadsheet by hand.",
+  "now": "Swaps and undo work in the app until Thursday noon, waiting in PR #41 for your merge.",
+  "to": "Swaps, skips and gifting a box, within the farm's limits on popular items.",
+  "stages": [
+    "s2",
+    "s3"
+  ],
+  "codes": "S2-1 · S2-4 · S2-7",
+  "status": "building",
+  "progress": 60,
+  "rag": "amber",
+  "ragWhy": "Built and tested, but not yet on a real Thursday; Gate 2's trial decides.",
+  "evidence": "Invented example data."
+}

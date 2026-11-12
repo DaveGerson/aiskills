@@ -1,0 +1,12 @@
+{
+  "order": 3,
+  "name": "Ordering and swaps",
+  "short": "S2",
+  "status": "pr",
+  "summary": "Members change their own box until Thursday noon.",
+  "leavesDone": 10,
+  "leavesTotal": 10,
+  "leavesNote": "10 of 10 tasks merged",
+  "statusLabel": "PR #41 ready",
+  "milestone": true
+}

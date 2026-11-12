@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "at": "2026-10-28T14:40:00Z",
+      "text": "Wave 2 of Packing and delivery started: packing screen and reversal screen."
+    },
+    {
+      "at": "2026-10-28T11:05:00Z",
+      "text": "Tablet stock counts merged into Stage 3 (S3-2)."
+    },
+    {
+      "at": "2026-10-27T16:30:00Z",
+      "text": "PR #41 opened for Ordering and swaps; Gate 2 is waiting on your trial."
+    },
+    {
+      "at": "2026-10-27T09:10:00Z",
+      "text": "200 test orders replayed with nothing lost."
+    },
+    {
+      "at": "2026-10-24T13:00:00Z",
+      "text": "You kept the default swap deadline: Thursday noon."
+    }
+  ]
+}

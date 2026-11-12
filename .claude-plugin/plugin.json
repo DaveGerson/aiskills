@@ -1,0 +1,25 @@
+{
+  "name": "davegerson-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for multi-session engineering programs, multi-track architecture governance, and living build-status artifacts.",
+  "author": {
+    "name": "Dave Gerson",
+    "url": "https://github.com/DaveGerson"
+  },
+  "homepage": "https://github.com/DaveGerson/aiskills#readme",
+  "repository": "https://github.com/DaveGerson/aiskills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "program-docs",
+    "architecture",
+    "decision-log",
+    "multi-agent",
+    "status-page",
+    "engineering-management"
+  ],
+  "skills": [
+    "./skills/program-docs",
+    "./skills/build-status-artifact"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "order": 3,
+  "area": "Pack the right boxes",
+  "who": "Packing team",
+  "from": "A printed list each Thursday night; late changes were phoned in.",
+  "now": "Unchanged for the team today; the packing screen is being built.",
+  "to": "A packing screen that updates live and marks each box packed.",
+  "stages": [
+    "s3"
+  ],
+  "codes": "S3-3",
+  "status": "building",
+  "progress": 25,
+  "rag": "amber",
+  "ragWhy": "On track, but the barn's tablet and wifi setup is untested.",
+  "evidence": "Invented example data."
+}

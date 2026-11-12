@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "term": "Task",
+      "means": "One piece of build work of about half a day, checked by someone other than its builder before it merges."
+    },
+    {
+      "term": "Wave",
+      "means": "Up to four tasks built side by side on separate files."
+    },
+    {
+      "term": "Stage PR",
+      "means": "One pull request per stage; you merge it after its gate's evidence is recorded."
+    },
+    {
+      "term": "Gate",
+      "means": "The checkpoint that opens the next stage; it passes on recorded evidence, not on anyone's word."
+    },
+    {
+      "term": "Green, amber, red",
+      "means": "Green: on track. Amber: a known risk with a plan. Red: blocked or unproven; needs a decision or evidence."
+    },
+    {
+      "term": "Usable checkpoint",
+      "means": "The next point where members or the team can use something new for real."
+    }
+  ]
+}

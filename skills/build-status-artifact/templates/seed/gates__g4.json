@@ -1,0 +1,13 @@
+{
+  "order": 4,
+  "name": "Gate 4",
+  "afterStage": "s4",
+  "opens": "Release 3",
+  "status": "later",
+  "needs": [
+    "Two weeks of payments on both processors with matching totals",
+    "The old processor closed"
+  ],
+  "ownerPart": "Approve closing the old processor",
+  "note": "Starts after Gate 3."
+}

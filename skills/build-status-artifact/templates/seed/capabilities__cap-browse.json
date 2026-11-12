@@ -1,0 +1,18 @@
+{
+  "order": 1,
+  "area": "See what is in season",
+  "who": "Member",
+  "from": "A PDF list emailed each Monday; items that sold out by Wednesday still showed.",
+  "now": "A live catalogue updates as the farm counts stock; sold-out items grey out within the hour.",
+  "to": "The same, plus a preview of next week and allergy filters.",
+  "stages": [
+    "s1",
+    "s3"
+  ],
+  "codes": "S1-2 · S1-5",
+  "status": "building",
+  "progress": 80,
+  "rag": "green",
+  "ragWhy": "Live since Stage 1; two weeks of counts matched the farm's own.",
+  "evidence": "Invented example data."
+}

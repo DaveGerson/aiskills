@@ -1,0 +1,9 @@
+{
+  "order": 1,
+  "risk": "No text provider is chosen, so delivery texts cannot start and Stage 3 may slip.",
+  "likelihood": "medium",
+  "impact": "high",
+  "mitigation": "Answer the delivery-text question this week; the coordinator prepares both setups' steps.",
+  "owner": "You (choice) · coordinator (setup)",
+  "status": "open"
+}

@@ -1,0 +1,14 @@
+{
+  "order": 3,
+  "name": "Gate 3",
+  "afterStage": "s3",
+  "opens": "Payments move",
+  "status": "pending",
+  "needs": [
+    "Packing screen used for two Thursdays without the printed list",
+    "Delivery texts reach a test group",
+    "Merge the Stage 3 PR"
+  ],
+  "ownerPart": "Choose the delivery-text provider",
+  "note": "Waits for Packing and delivery to finish."
+}

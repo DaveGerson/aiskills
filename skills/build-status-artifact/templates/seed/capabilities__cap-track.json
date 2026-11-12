@@ -1,0 +1,17 @@
+{
+  "order": 4,
+  "area": "Know when the box arrives",
+  "who": "Member",
+  "from": "Drivers phoned members who were not home.",
+  "now": "Not started.",
+  "to": "A delivery window by text the evening before, and a live tracker on the day.",
+  "stages": [
+    "s3"
+  ],
+  "codes": "S3-8 · S3-9",
+  "status": "planned",
+  "progress": 0,
+  "rag": "red",
+  "ragWhy": "Needs a text provider, and that choice is still open.",
+  "evidence": "Invented example data."
+}

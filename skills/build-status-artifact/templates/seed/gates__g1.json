@@ -1,0 +1,13 @@
+{
+  "order": 1,
+  "name": "Gate 1",
+  "afterStage": "s1",
+  "opens": "Ordering and swaps",
+  "status": "passed",
+  "needs": [
+    "Catalogue matched the farm's Friday count for two weeks",
+    "Ten members tried it and reported no blocking problem"
+  ],
+  "ownerPart": "Ten member interviews (done)",
+  "note": "Passed 14 Oct."
+}

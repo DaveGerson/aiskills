@@ -1,0 +1,12 @@
+{
+  "order": 1,
+  "area": "Order data safety",
+  "rag": "green",
+  "verdict": "Orders live in one place with a full history, and 200 replayed test orders lost nothing.",
+  "recommendation": "Keep the replay in the gate checks for Stages 3 and 4.",
+  "evidence": [
+    "Replay report, 27 Oct",
+    "Order service tests"
+  ],
+  "against": "Never lose a member's order"
+}

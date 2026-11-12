@@ -1,0 +1,23 @@
+{
+  "order": 2,
+  "question": "May members gift a box to someone outside the subscription?",
+  "context": "Members have asked for it. It adds a second delivery address per order, which touches packing labels and the tracker.",
+  "choices": [
+    {
+      "key": "A",
+      "label": "Yes, in Release 3"
+    },
+    {
+      "key": "B",
+      "label": "Later, after Release 3"
+    },
+    {
+      "key": "C",
+      "label": "No"
+    }
+  ],
+  "defaultKey": "B",
+  "neededBy": "any time",
+  "status": "open",
+  "source": "plan"
+}

@@ -1,0 +1,11 @@
+{
+  "order": 1,
+  "title": "Packing and delivery",
+  "status": "building",
+  "intro": "12 tasks in three waves; 4 done.",
+  "items": [
+    "The packing team works from a live screen instead of a printed list.",
+    "Members get their delivery window by text the evening before (once a provider is chosen).",
+    "The team can reverse any order change with a reason."
+  ]
+}

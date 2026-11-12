@@ -1,0 +1,17 @@
+{
+  "order": 5,
+  "area": "Pay and manage the subscription",
+  "who": "Member",
+  "from": "The old processor charges monthly; changes go through email.",
+  "now": "Not started; the plan is agreed.",
+  "to": "Card details, pauses and refunds in the app, on the new processor.",
+  "stages": [
+    "s4"
+  ],
+  "codes": "S4-1..9",
+  "status": "planned",
+  "progress": 0,
+  "rag": "amber",
+  "ragWhy": "Straightforward, but needs a two-week overlap with the old processor.",
+  "evidence": "Invented example data."
+}

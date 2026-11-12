@@ -1,0 +1,8 @@
+{
+  "order": 2,
+  "title": "Reverse a change, with a reason",
+  "code": "S3-4",
+  "status": "verifying",
+  "plain": "The team can undo any order change and must say why; the member sees the history.",
+  "note": "Second reviewer checking now."
+}

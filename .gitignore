@@ -1,0 +1,21 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node / Playwright artifacts (if running shoot.cjs locally)
+node_modules/
+
+# Local scratch or generated batch outputs
+.claude/team-context/
+batches/
+*.harness.html

@@ -1,0 +1,10 @@
+{
+  "order": 5,
+  "name": "Payments move",
+  "short": "S4",
+  "status": "planned",
+  "summary": "Card payments move to the new processor; the old one closes.",
+  "leavesDone": 0,
+  "leavesTotal": 9,
+  "leavesNote": "0 of 9 tasks merged"
+}

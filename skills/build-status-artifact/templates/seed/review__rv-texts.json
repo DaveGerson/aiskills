@@ -1,0 +1,12 @@
+{
+  "order": 3,
+  "area": "Delivery texts",
+  "rag": "red",
+  "verdict": "Nothing can be built for texts until a provider is chosen, and Stage 3 is a third done.",
+  "recommendation": "Answer the delivery-text question this week; the default adds a week to Stage 3.",
+  "evidence": [
+    "Open question: delivery texts",
+    "Stage 3 plan"
+  ],
+  "against": "Release 3 scope"
+}

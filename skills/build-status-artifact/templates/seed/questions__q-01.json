@@ -1,0 +1,24 @@
+{
+  "order": 1,
+  "question": "Which company should send the delivery-window texts?",
+  "context": "Both cost about the same per text; the difference is setup time and whether the farm adds a new supplier.",
+  "choices": [
+    {
+      "key": "A",
+      "label": "A text-only provider with the quickest setup (about a day)"
+    },
+    {
+      "key": "B",
+      "label": "The farm's current email provider, which also sends texts (about a week to set up)"
+    },
+    {
+      "key": "C",
+      "label": "Skip texts in Release 3; show the window in the app only"
+    }
+  ],
+  "defaultKey": "B",
+  "recommendedKey": "A",
+  "neededBy": "before Packing and delivery finishes",
+  "status": "open",
+  "source": "plan"
+}

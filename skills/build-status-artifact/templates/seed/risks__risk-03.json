@@ -1,0 +1,9 @@
+{
+  "order": 3,
+  "risk": "A member is charged twice during the payments move.",
+  "likelihood": "low",
+  "impact": "high",
+  "mitigation": "Two-week overlap with daily matched totals; refunds are one click for the team.",
+  "owner": "Coordinator",
+  "status": "open"
+}

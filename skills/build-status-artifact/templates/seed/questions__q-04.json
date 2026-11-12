@@ -1,0 +1,18 @@
+{
+  "order": 4,
+  "question": "When should swaps close each week?",
+  "choices": [
+    {
+      "key": "A",
+      "label": "Wednesday evening"
+    },
+    {
+      "key": "B",
+      "label": "Thursday noon"
+    }
+  ],
+  "defaultKey": "B",
+  "status": "answered",
+  "answer": "Thursday noon (default kept, 24 Oct).",
+  "source": "plan"
+}

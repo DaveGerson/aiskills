@@ -1,0 +1,11 @@
+{
+  "order": 2,
+  "name": "Live catalogue",
+  "short": "S1",
+  "status": "merged",
+  "summary": "Members see what is in season, updated as the farm counts stock.",
+  "leavesDone": 8,
+  "leavesTotal": 8,
+  "leavesNote": "8 of 8 tasks merged",
+  "statusLabel": "Merged"
+}

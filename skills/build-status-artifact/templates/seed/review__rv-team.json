@@ -1,0 +1,12 @@
+{
+  "order": 4,
+  "area": "Packing team adoption",
+  "rag": "amber",
+  "verdict": "The screen follows the printed list's layout, which helps; the barn's wifi is unknown.",
+  "recommendation": "Test the two tablets in the barn on a Thursday evening before the trial.",
+  "evidence": [
+    "Team interview notes",
+    "Tablet setup task S3-5"
+  ],
+  "against": "The team keeps working on a bad-signal day"
+}

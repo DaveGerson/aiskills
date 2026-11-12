@@ -1,0 +1,12 @@
+{
+  "order": 2,
+  "area": "Swaps and the deadline",
+  "rag": "amber",
+  "verdict": "The rules are right and tested, but no real Thursday has run them with the packing team.",
+  "recommendation": "Run the Gate 2 trial before Stage 3's packing screen depends on swap data.",
+  "evidence": [
+    "PR #41",
+    "Gate 2 needs"
+  ],
+  "against": "Decision D-3"
+}

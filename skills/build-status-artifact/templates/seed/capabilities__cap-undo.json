@@ -1,0 +1,18 @@
+{
+  "order": 6,
+  "area": "Fix a mistake",
+  "who": "Member and team",
+  "from": "Mistakes were fixed by phone and spreadsheet edits.",
+  "now": "Members can undo a swap until Thursday noon.",
+  "to": "The team can reverse any order change with a reason, and members see the history.",
+  "stages": [
+    "s2",
+    "s3"
+  ],
+  "codes": "S2-5 · S3-4",
+  "status": "building",
+  "progress": 45,
+  "rag": "green",
+  "ragWhy": "Undo is built; the team's reversal screen is in this wave.",
+  "evidence": "Invented example data."
+}

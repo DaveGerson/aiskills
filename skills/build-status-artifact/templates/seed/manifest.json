@@ -1,0 +1,297 @@
+[
+  {
+    "collection": "meta",
+    "doc_id": "arch",
+    "file": "meta__arch.json"
+  },
+  {
+    "collection": "meta",
+    "doc_id": "glossary",
+    "file": "meta__glossary.json"
+  },
+  {
+    "collection": "meta",
+    "doc_id": "now",
+    "file": "meta__now.json"
+  },
+  {
+    "collection": "meta",
+    "doc_id": "page",
+    "file": "meta__page.json"
+  },
+  {
+    "collection": "meta",
+    "doc_id": "plan",
+    "file": "meta__plan.json"
+  },
+  {
+    "collection": "meta",
+    "doc_id": "review",
+    "file": "meta__review.json"
+  },
+  {
+    "collection": "log",
+    "doc_id": "recent",
+    "file": "log__recent.json"
+  },
+  {
+    "collection": "stages",
+    "doc_id": "s0",
+    "file": "stages__s0.json"
+  },
+  {
+    "collection": "stages",
+    "doc_id": "s1",
+    "file": "stages__s1.json"
+  },
+  {
+    "collection": "stages",
+    "doc_id": "s2",
+    "file": "stages__s2.json"
+  },
+  {
+    "collection": "stages",
+    "doc_id": "s3",
+    "file": "stages__s3.json"
+  },
+  {
+    "collection": "stages",
+    "doc_id": "s4",
+    "file": "stages__s4.json"
+  },
+  {
+    "collection": "gates",
+    "doc_id": "g1",
+    "file": "gates__g1.json"
+  },
+  {
+    "collection": "gates",
+    "doc_id": "g2",
+    "file": "gates__g2.json"
+  },
+  {
+    "collection": "gates",
+    "doc_id": "g3",
+    "file": "gates__g3.json"
+  },
+  {
+    "collection": "gates",
+    "doc_id": "g4",
+    "file": "gates__g4.json"
+  },
+  {
+    "collection": "capabilities",
+    "doc_id": "cap-browse",
+    "file": "capabilities__cap-browse.json"
+  },
+  {
+    "collection": "capabilities",
+    "doc_id": "cap-pack",
+    "file": "capabilities__cap-pack.json"
+  },
+  {
+    "collection": "capabilities",
+    "doc_id": "cap-pay",
+    "file": "capabilities__cap-pay.json"
+  },
+  {
+    "collection": "capabilities",
+    "doc_id": "cap-swap",
+    "file": "capabilities__cap-swap.json"
+  },
+  {
+    "collection": "capabilities",
+    "doc_id": "cap-track",
+    "file": "capabilities__cap-track.json"
+  },
+  {
+    "collection": "capabilities",
+    "doc_id": "cap-undo",
+    "file": "capabilities__cap-undo.json"
+  },
+  {
+    "collection": "review",
+    "doc_id": "rv-data",
+    "file": "review__rv-data.json"
+  },
+  {
+    "collection": "review",
+    "doc_id": "rv-pay",
+    "file": "review__rv-pay.json"
+  },
+  {
+    "collection": "review",
+    "doc_id": "rv-swaps",
+    "file": "review__rv-swaps.json"
+  },
+  {
+    "collection": "review",
+    "doc_id": "rv-team",
+    "file": "review__rv-team.json"
+  },
+  {
+    "collection": "review",
+    "doc_id": "rv-texts",
+    "file": "review__rv-texts.json"
+  },
+  {
+    "collection": "asks",
+    "doc_id": "ask-01",
+    "file": "asks__ask-01.json"
+  },
+  {
+    "collection": "asks",
+    "doc_id": "ask-02",
+    "file": "asks__ask-02.json"
+  },
+  {
+    "collection": "asks",
+    "doc_id": "ask-03",
+    "file": "asks__ask-03.json"
+  },
+  {
+    "collection": "asks",
+    "doc_id": "ask-04",
+    "file": "asks__ask-04.json"
+  },
+  {
+    "collection": "risks",
+    "doc_id": "risk-01",
+    "file": "risks__risk-01.json"
+  },
+  {
+    "collection": "risks",
+    "doc_id": "risk-02",
+    "file": "risks__risk-02.json"
+  },
+  {
+    "collection": "risks",
+    "doc_id": "risk-03",
+    "file": "risks__risk-03.json"
+  },
+  {
+    "collection": "risks",
+    "doc_id": "risk-04",
+    "file": "risks__risk-04.json"
+  },
+  {
+    "collection": "decisions",
+    "doc_id": "d-1",
+    "file": "decisions__d-1.json"
+  },
+  {
+    "collection": "decisions",
+    "doc_id": "d-2",
+    "file": "decisions__d-2.json"
+  },
+  {
+    "collection": "decisions",
+    "doc_id": "d-3",
+    "file": "decisions__d-3.json"
+  },
+  {
+    "collection": "decisions",
+    "doc_id": "d-4",
+    "file": "decisions__d-4.json"
+  },
+  {
+    "collection": "questions",
+    "doc_id": "q-01",
+    "file": "questions__q-01.json"
+  },
+  {
+    "collection": "questions",
+    "doc_id": "q-02",
+    "file": "questions__q-02.json"
+  },
+  {
+    "collection": "questions",
+    "doc_id": "q-03",
+    "file": "questions__q-03.json"
+  },
+  {
+    "collection": "questions",
+    "doc_id": "q-04",
+    "file": "questions__q-04.json"
+  },
+  {
+    "collection": "path",
+    "doc_id": "p-1",
+    "file": "path__p-1.json"
+  },
+  {
+    "collection": "path",
+    "doc_id": "p-2",
+    "file": "path__p-2.json"
+  },
+  {
+    "collection": "path",
+    "doc_id": "p-3",
+    "file": "path__p-3.json"
+  },
+  {
+    "collection": "work",
+    "doc_id": "S3-3",
+    "file": "work__S3-3.json"
+  },
+  {
+    "collection": "work",
+    "doc_id": "S3-4",
+    "file": "work__S3-4.json"
+  },
+  {
+    "collection": "work",
+    "doc_id": "S3-5",
+    "file": "work__S3-5.json"
+  },
+  {
+    "collection": "owner",
+    "doc_id": "merge",
+    "file": "owner__merge.json"
+  },
+  {
+    "collection": "owner",
+    "doc_id": "trial",
+    "file": "owner__trial.json"
+  },
+  {
+    "collection": "built",
+    "doc_id": "b-1",
+    "file": "built__b-1.json"
+  },
+  {
+    "collection": "built",
+    "doc_id": "b-2",
+    "file": "built__b-2.json"
+  },
+  {
+    "collection": "built",
+    "doc_id": "b-3",
+    "file": "built__b-3.json"
+  },
+  {
+    "collection": "built",
+    "doc_id": "b-4",
+    "file": "built__b-4.json"
+  },
+  {
+    "collection": "built",
+    "doc_id": "b-5",
+    "file": "built__b-5.json"
+  },
+  {
+    "collection": "built",
+    "doc_id": "b-6",
+    "file": "built__b-6.json"
+  },
+  {
+    "collection": "gains",
+    "doc_id": "s3",
+    "file": "gains__s3.json"
+  },
+  {
+    "collection": "gains",
+    "doc_id": "s4",
+    "file": "gains__s4.json"
+  }
+]

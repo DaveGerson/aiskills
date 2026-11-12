@@ -1,0 +1,23 @@
+{
+  "name": "davegerson",
+  "owner": {
+    "name": "Dave Gerson",
+    "url": "https://github.com/DaveGerson"
+  },
+  "description": "Dave Gerson's agent skills for multi-session engineering programs and live status artifacts.",
+  "plugins": [
+    {
+      "name": "davegerson-skills",
+      "source": "./",
+      "description": "Standard program doc sets (decision logs, critic-reviewed architecture maps, multi-track briefs/designs/status) and database-backed build status pages.",
+      "category": "engineering",
+      "keywords": [
+        "program-docs",
+        "build-status-artifact",
+        "architecture",
+        "decision-log",
+        "multi-agent"
+      ]
+    }
+  ]
+}

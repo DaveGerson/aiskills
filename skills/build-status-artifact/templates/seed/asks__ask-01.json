@@ -1,0 +1,8 @@
+{
+  "order": 1,
+  "priority": "P0",
+  "ask": "Every control works with a keyboard",
+  "honoured": "yes",
+  "how": "Ordering, swaps and undo pass a keyboard-only walkthrough.",
+  "where": "PR #41 checks"
+}

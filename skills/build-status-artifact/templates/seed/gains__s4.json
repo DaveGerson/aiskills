@@ -1,0 +1,10 @@
+{
+  "order": 2,
+  "title": "Payments move",
+  "status": "planned",
+  "intro": "9 tasks after Gate 3.",
+  "items": [
+    "Members manage card details, pauses and refunds in the app.",
+    "The old processor closes after two weeks of matched totals."
+  ]
+}

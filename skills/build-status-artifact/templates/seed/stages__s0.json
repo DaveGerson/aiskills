@@ -1,0 +1,11 @@
+{
+  "order": 1,
+  "name": "Foundations",
+  "short": "S0",
+  "status": "merged",
+  "summary": "Accounts, the shared database and the test setup.",
+  "leavesDone": 6,
+  "leavesTotal": 6,
+  "leavesNote": "6 of 6 tasks merged",
+  "statusLabel": "Merged"
+}

@@ -1,0 +1,75 @@
+{
+  "asOf": "28 Oct 2026",
+  "caption": "One weekly order flows down the middle column. The first picture is the service before the move; the second is Release 3, tinted by build status. Dashed outlines in the first mark the parts that change.",
+  "beforeTitle": "Before the move",
+  "afterTitle": "Release 3 · tinted by build status",
+  "note": "Every part in the second picture reads and writes the shared database; the lines show only one order's own steps.",
+  "nodes": {
+    "to.catalog": {
+      "status": "done",
+      "order": 1,
+      "label": "Live catalogue",
+      "note": "Replaces the Monday PDF; sold-out items grey out within the hour."
+    },
+    "to.app": {
+      "status": "building",
+      "order": 2,
+      "label": "Member app",
+      "note": "Ordering and swaps are built (PR #41); delivery tracking arrives in Stage 3."
+    },
+    "to.swaps": {
+      "status": "done",
+      "order": 3,
+      "label": "Swap rules",
+      "note": "The Thursday-noon deadline and the farm's limits on popular items."
+    },
+    "to.orders": {
+      "status": "done",
+      "order": 4,
+      "label": "Order service",
+      "note": "One place for every order; replaces the hand-edited spreadsheet."
+    },
+    "to.payments": {
+      "status": "planned",
+      "order": 5,
+      "label": "Payments",
+      "note": "Moves to the new processor in Stage 4, with a two-week overlap."
+    },
+    "to.db": {
+      "status": "same",
+      "order": 6,
+      "label": "Shared database",
+      "note": ""
+    },
+    "to.inventory": {
+      "status": "done",
+      "order": 7,
+      "label": "Inventory",
+      "note": "Stock counted on a tablet updates the catalogue straight away."
+    },
+    "to.packing": {
+      "status": "building",
+      "order": 8,
+      "label": "Packing screen",
+      "note": "A live list, box by box, on the barn's two tablets."
+    },
+    "to.lab": {
+      "status": "lab",
+      "order": 9,
+      "label": "Reporting lab",
+      "note": "A nightly copy for planning reports. Never touches live orders."
+    },
+    "to.notify": {
+      "status": "planned",
+      "order": 10,
+      "label": "Member texts",
+      "note": "Delivery-window texts the evening before; waits on the provider choice."
+    },
+    "to.delivery": {
+      "status": "planned",
+      "order": 11,
+      "label": "Delivery tracker",
+      "note": "Routes and live status on delivery day."
+    }
+  }
+}
