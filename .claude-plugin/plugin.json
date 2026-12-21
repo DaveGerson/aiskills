@@ -20,6 +20,10 @@
   ],
   "skills": [
     "./skills/program-docs",
-    "./skills/build-status-artifact"
+    "./skills/build-status-artifact",
+    "./skills/user-outcome-first",
+    "./skills/offline-safe-testing",
+    "./skills/cross-repo-handoffs",
+    "./skills/worktree-fleet-hygiene"
   ]
 }
