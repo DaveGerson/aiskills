@@ -39,6 +39,26 @@ Pairs on top of `program-docs` (or any multi-wave plan) to publish a persistent 
 - **Interactive answers loop:** Stakeholders answer open multiple-choice decision cards directly on the page (desktop or mobile); the agent polls `answers/*` at each merge or check-in and records rulings back into the project's decision log.
 - **Validated batch tooling:** Includes [`make_batches.py`](./skills/build-status-artifact/scripts/make_batches.py), local light/dark viewport harness scripts (`make_harness.py`, `shoot.cjs`), and a complete example seed project (**Orchard**) in [`templates/seed/`](./skills/build-status-artifact/templates/seed/).
 
+### 3. [`user-outcome-first`](./skills/user-outcome-first/SKILL.md)
+**Plain-language scoping, lightest-form sizing, and end-to-end proof for any change.**
+
+Anchors every feature, refactor, or bugfix in **Who** feels it, the **Moment** friction hits, and what changes **After**. Walks the lightest-form solution ladder (copy/config → prompt/tool → data model → new subsystem), checks for scope rabbit holes, and proves value with a repeatable end-to-end walkthrough rather than test-count vanity.
+
+### 4. [`offline-safe-testing`](./skills/offline-safe-testing/SKILL.md)
+**`$0` offline-safe test sandbox discipline.**
+
+Isolates test runs across five layers: temp `HOME` and state directories, blank-wins secret shadowing (`API_KEY=""` so `.env` loaders cannot re-populate real keys), non-loopback socket fencing, ephemeral `port=0` / dedicated spare ports, and sanitized local fixtures so live user data and paid APIs stay untouched.
+
+### 5. [`cross-repo-handoffs`](./skills/cross-repo-handoffs/SKILL.md)
+**Thin, explicit boundaries across decoupled repositories or domain packages.**
+
+Keeps multi-repo changes safe with zero accidental cross-imports, explicit contract diffs (field changes, compatibility, validation owner), shared golden fixture parity tested on both sides, and exporter-first rollout sequencing.
+
+### 6. [`worktree-fleet-hygiene`](./skills/worktree-fleet-hygiene/SKILL.md)
+**Read-only fleet audits, safe worktree pruning, and clean merge-time snapshots.**
+
+Orients across parallel git worktrees read-only, sorts every tree into `Safe to prune` (`0` ahead, clean, unlocked, idle), `Needs owner review`, or `Protected (hands-off)`, removes approved trees without `--force`, and regenerates auto-generated snapshot files from merged sources instead of hand-resolving conflict markers.
+
 ---
 
 ## Quick Installation
@@ -62,6 +82,10 @@ git clone https://github.com/DaveGerson/aiskills.git ~/.local/share/davegerson-a
 # Link individual skills into Claude Code or Codex:
 ln -sfn ~/.local/share/davegerson-aiskills/skills/program-docs ~/.claude/skills/program-docs
 ln -sfn ~/.local/share/davegerson-aiskills/skills/build-status-artifact ~/.claude/skills/build-status-artifact
+ln -sfn ~/.local/share/davegerson-aiskills/skills/user-outcome-first ~/.claude/skills/user-outcome-first
+ln -sfn ~/.local/share/davegerson-aiskills/skills/offline-safe-testing ~/.claude/skills/offline-safe-testing
+ln -sfn ~/.local/share/davegerson-aiskills/skills/cross-repo-handoffs ~/.claude/skills/cross-repo-handoffs
+ln -sfn ~/.local/share/davegerson-aiskills/skills/worktree-fleet-hygiene ~/.claude/skills/worktree-fleet-hygiene
 ```
 
 In **Google Antigravity (AGY)**, point `~/.gemini/config/skills.json` at `~/.claude/skills` (or directly at `~/.local/share/davegerson-aiskills/skills`) so both harnesses share one skill tree cleanly — see [`setup/antigravity/skills.json`](./setup/antigravity/skills.json).
@@ -101,7 +125,11 @@ Rather than copying third-party repositories into this repo, [`docs/STACK_AND_DE
 │   └── codex/                 # AGENTS.md, config.snippet.toml
 ├── skills/
 │   ├── build-status-artifact/ # Live DB-backed status page, Orchard seed & batch validator
-│   └── program-docs/          # Multi-session / multi-track program doc set & 10 templates
+│   ├── cross-repo-handoffs/   # Contract diffs, golden fixtures & exporter-first rollouts
+│   ├── offline-safe-testing/  # $0 test isolation: temp HOME, blank secrets & socket fencing
+│   ├── program-docs/          # Multi-session / multi-track program doc set & 10 templates
+│   ├── user-outcome-first/    # Outcome anchoring, lightest-form ladder & e2e walkthroughs
+│   └── worktree-fleet-hygiene/ # Read-only fleet audits, safe pruning & snapshot regeneration
 ├── CLAUDE.md                  # Maintainer & agent conventions for this repository
 ├── AGENTS.md                  # Symlink to CLAUDE.md
 └── LICENSE                    # MIT
